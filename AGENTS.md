@@ -20,13 +20,13 @@ GitHub code review tools. Runs via `uv run --with fastmcp` (stdio transport).
 
 ## Adding a new server
 
-1. Create a subdirectory: `mkdir ~/workspace/mcp/{server_name}/`
+1. Create a subdirectory: `mkdir ~/workspace/mcps/{server_name}/`
 2. Add a `server.py` using FastMCP (`from fastmcp import FastMCP`)
 3. Register in `~/.cursor/mcp.json`:
    ```json
    "{server_name}": {
      "command": "uv",
-     "args": ["run", "--with", "fastmcp", "fastmcp", "run", "/Users/joaofelix/workspace/mcp/{server_name}/server.py"]
+     "args": ["run", "--with", "fastmcp", "fastmcp", "run", "/Users/joaofelix/workspace/mcps/{server_name}/server.py"]
    }
    ```
 4. Restart Cursor or reload MCP servers

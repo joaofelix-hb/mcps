@@ -37,7 +37,7 @@ Add a server to `~/.cursor/mcp.json`:
       "args": [
         "run", "--with", "fastmcp",
         "fastmcp", "run",
-        "/Users/joaofelix/workspace/mcp/code_review/server.py"
+        "/Users/joaofelix/workspace/mcps/code_review/server.py"
       ]
     }
   }
