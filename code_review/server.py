@@ -88,7 +88,8 @@ def _gh_api(endpoint: str, method: str = "GET", input_data: str | None = None) -
     args = ["api", endpoint]
     if method != "GET":
         args.extend(["-X", method])
-    if endpoint.endswith("/files") or endpoint.endswith("/comments") or endpoint.endswith("/reviews"):
+    # gh rejects --paginate on non-GET requests, so only paginate reads.
+    if method == "GET" and endpoint.endswith(("/files", "/comments", "/reviews")):
         args.append("--paginate")
     if input_data:
         args.extend(["--input", "-"])
